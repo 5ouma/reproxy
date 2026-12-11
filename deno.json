@@ -1,6 +1,6 @@
 {
   "name": "@5ouma/reproxy",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "exports": "./src/server.ts",
   "publish": {
     "include": ["LICENSE", "README.md", "deno.json", "src/"],
